@@ -1,10 +1,10 @@
 {
-"mvrv": 1.008,
-"mvrvZscore": 0.014,
-"sopr": 0.9981,
-"nupl": 0.0085,
-"realizedPrice": 49458,
-"realizedCap": 991924002369,
-"date": "2026-12-25",
-"updated": "2027-01-01T19:55:34Z"
+"mvrv": 0.997,
+"mvrvZscore": -0.005,
+"sopr": 0.9962,
+"nupl": -0.0035,
+"realizedPrice": 49453,
+"realizedCap": 990603378151,
+"date": "2026-12-26",
+"updated": "2027-01-02T06:32:15Z"
 }
